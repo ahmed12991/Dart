@@ -1,0 +1,54 @@
+void main(){
+// String name="ahmed";
+// int age=20;
+// double weight=6.8;
+// bool isGrade=true;
+//num =int,double اي عدد مش شرط ده او ده
+// print(name);
+//*******************************************************************************************
+// var weight=22;
+// // weight=true;
+// dynamic h="dddd";
+// h=90;
+// print(" 
+// var يعني اغير عادي ولكن تكون زي الداتا تايب 
+// dynamic  عادي اغير لاي داتا تايب بغض النظر عن نوع الاولي 
+// ")
+//********************************************************************************************
+// const DateTime date1 =DateTime.now();
+// final DateTime date2 =DateTime.now();
+// print(date2);
+// الاول قيمه ثابته معروفه وقت ال time Compiler
+//قيمه بتتحدد مره واحده وقت ال run time
+//********************************************************************************************
+// string ?=image="klsfhkdsfn";=> لما يكون فيه بيانات
+// print(image??"hskjhfdjkd");
+
+
+// string ?=image=;
+// print(image??"hskjhfdjkd");=.دي القيمه الديفولت لو ملقاش حاجه في قاعده البيانات لو مافيش قيمه افتراضيه زي دي البرنامج هيضرب
+//*********************************************************************************************
+//!  احط علامه تعجب لما اكون متأكد انه مش  ب نل  null
+// بخلي المتغير نل ؟
+// بقوله لو المتغير نل يحط قيمه افتراضيه؟؟
+//********************************************************************************************
+// print("enter your name");
+// string?name=stadin.readLineSync();لاستقبال بيانات من المستخدم 
+// print("hello world $name ");
+
+
+// print("enter your age");
+// string?age=stadin.readLineSync();
+// print("hello world $age ");
+
+//*********************************************************************************************
+// print("enter your first num");
+// string?firstnameinput = stadin.readLineSync();
+// print(first firstnameinput);
+// int?firstnum=int.tryparse(firstnameinput)
+// print("first num= $firstnum");
+//**********************************************************************************************
+
+
+
+}
