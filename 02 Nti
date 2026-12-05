@@ -15,4 +15,20 @@ void main() {
   myCar.displayInfo();
 }
 //****************************************************************
+class Car {
+  String name;
+  String color;
+  int model;
 
+  Car(this.name, this.color, this.model);
+
+  void displayInfo() {
+    print('Car: $name $color ($model)');
+  }
+}
+
+void main() {
+  Car Car1 = Car('Bmw', 'Red', 2027);
+  Car1 .displayInfo();
+}
+//**************************************************************
