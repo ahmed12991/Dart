@@ -1,0 +1,18 @@
+class Car {
+  String make;
+  String model;
+  int year;
+
+  Car(this.make, this.model, this.year);
+
+  void displayInfo() {
+    print('Car: $make $model ($year)');
+  }
+}
+
+void main() {
+  Car myCar = Car('Toyota', 'Bmw', 2020);
+  myCar.displayInfo();
+}
+//****************************************************************
+
